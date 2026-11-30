@@ -81,6 +81,8 @@
 (defconst emir-rewrite-threshold 64)
 (defconst emir-rewrite-always-update '("ideasman42" "laishulu"))
 
+(defvar emir-suspend-hg-mirroring nil)
+
 ;;; Repositories
 
 ;; Emacs' history, including very recent history, is littered with so
@@ -530,6 +532,10 @@ each package, regardless of whether any new commits were fetched."
       (let ((name (oref pkg name)))
         (cond ((and from (string< name from))
                (push name skipped))
+              ((and emir-suspend-hg-mirroring
+                    (cl-typep pkg 'epkg-hg-package))
+               (push name skipped)
+               (message "Skipping hg using %s...done" name))
               ((and (emir--config name :suspended)
                     (not recreate))
                (push name skipped)
