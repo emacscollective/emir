@@ -1,23 +1,23 @@
 ;;; emir.el --- Maintain the Emacsmirror  -*- lexical-binding:t -*-
 
-;; Copyright (C) 2016-2026 Jonas Bernoulli
+;; Copyright (C) 2016-2027 Jonas Bernoulli
 
 ;; Author: Jonas Bernoulli <emacs.emir@jonas.bernoulli.dev>
 ;; Homepage: https://github.com/emacscollective/emir
 ;; Keywords: local
 
-;; Package-Version: 3.6.5
+;; Package-Version: 3.6.6
 ;; Package-Requires: (
 ;;     (emacs        "30.1")
 ;;     (compat       "31.1")
-;;     (borg          "4.6")
+;;     (borg          "4.7")
 ;;     (cond-let      "1.1")
 ;;     (elx           "2.3")
 ;;     (emacsql       "4.4")
-;;     (epkg          "4.2")
+;;     (epkg          "4.3")
 ;;     (ghub          "5.4")
 ;;     (llama         "1.0")
-;;     (magit         "4.7")
+;;     (magit         "4.8")
 ;;     (package-build "5.1"))
 
 ;; SPDX-License-Identifier: GPL-3.0-or-later
